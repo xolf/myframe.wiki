@@ -8,9 +8,11 @@ First of all you have to set ```AllowOverride None``` to ```AllowOverride All```
 ### 2. Tutorial
 #### 2.1 Variables
 * ROUTE : Returns the URL e.g. http://start/new/setup, ROUTE = /start/new/setup
-* $varRoute : Returns the URL seperated by / e.g. http://start/new/setup, ```$varRoute[0] = start, $varRoute[1] = new, $varRoute[2] = setup```
+* $varRoute : Returns the URL seperated by "/" e.g. http://start/new/setup, ```$varRoute[0] = start, $varRoute[1] = new, $varRoute[2] = setup```
+
 #### 2.2 Functions
 * getView($view) : Returns the path to the files in thw views folder e.g. ````getView('test') = 'view/test.php'```
+
 ### 3. Reporting an Issue
 If you have found a bug, or want to have a new function in MyFrame, I'll be happy when you post it on the [MyFrame Issue](https://github.com/xolf/myframe/archive/master.zip) page.
 
