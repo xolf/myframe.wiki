@@ -5,7 +5,7 @@ MyFrame is optimized for Apache2. i'm looking forward to optimize it for nginx a
 Click [here](https://github.com/xolf/myframe/archive/master.zip) for downloading MyFrame on your machine. Unzip the archive in your web folder.
 #### 1.2 Setup Apache
 First of all you have to set ```AllowOverride None``` to ```AllowOverride All``` and install Mod rewrite with ```a2enmod rewrite```. Restart apache after installing.
-### 2. Tutorial
+### 2. Variables and Functions
 #### 2.1 Variables
 * ROUTE : Returns the URL e.g. http://start/new/setup, ROUTE = /start/new/setup
 * $varRoute : Returns the URL seperated by "/" e.g. http://start/new/setup, ```$varRoute[0] = start, $varRoute[1] = new, $varRoute[2] = setup```
